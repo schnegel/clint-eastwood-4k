@@ -1,0 +1,1863 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clint Eastwood — Seleção 4K Ultra HD</title>
+  <meta name="description" content="Explore e escolha seus filmes favoritos do Clint Eastwood lançados em disco 4K Ultra HD." />
+  <meta property="og:title" content="Clint Eastwood — Seleção 4K Ultra HD" />
+  <meta property="og:description" content="Escolha os filmes que você gostaria de assistir ou ter na coleção. 18 clássicos em 4K Ultra HD." />
+  <meta property="og:image" content="hero-bg.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0a0908;
+      --bg-elevated: #141210;
+      --bg-card: #171411;
+      --bg-card-hover: #1e1a15;
+      --gold: #e0ad54;
+      --gold-bright: #f5cd7e;
+      --gold-dim: rgba(224, 173, 84, 0.16);
+      --gold-border: rgba(224, 173, 84, 0.22);
+      --text: #f7f2e8;
+      --text-muted: #b8ae9f;
+      --text-soft: #8a8073;
+      --whatsapp: #25d366;
+      --whatsapp-hover: #20bd5a;
+      --danger: #e05d5d;
+      --radius: 16px;
+      --shadow-card: 0 18px 40px rgba(0, 0, 0, 0.55);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.55;
+      min-height: 100vh;
+      overflow-x: hidden;
+      padding-bottom: 112px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Subtle 35mm film grain overlay */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 999;
+      opacity: 0.032;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+
+    /* HERO SECTION */
+    .hero {
+      position: relative;
+      min-height: 74vh;
+      display: flex;
+      align-items: flex-end;
+      padding: 64px 24px 56px;
+      overflow: hidden;
+      border-bottom: 1px solid rgba(224, 173, 84, 0.18);
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background: url('hero-bg.jpg') center right / cover no-repeat;
+      transform: scale(1.03);
+      filter: brightness(0.76) contrast(1.06);
+      z-index: 0;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(90deg, rgba(10, 9, 8, 0.94) 0%, rgba(10, 9, 8, 0.78) 44%, rgba(10, 9, 8, 0.28) 78%, rgba(10, 9, 8, 0.5) 100%),
+        linear-gradient(180deg, rgba(10, 9, 8, 0.45) 0%, rgba(10, 9, 8, 0.15) 45%, rgba(10, 9, 8, 0.98) 100%);
+      z-index: 1;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      max-width: 1240px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    .uhd-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 7px 16px;
+      border-radius: 999px;
+      background: rgba(20, 17, 13, 0.78);
+      border: 1px solid rgba(224, 173, 84, 0.45);
+      color: var(--gold-bright);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      backdrop-filter: blur(10px);
+      margin-bottom: 20px;
+    }
+
+    .uhd-pill .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--gold-bright);
+      box-shadow: 0 0 12px var(--gold-bright);
+    }
+
+    .hero h1 {
+      font-family: 'Cinzel', Georgia, serif;
+      font-size: clamp(2.5rem, 6vw, 4.7rem);
+      font-weight: 700;
+      line-height: 1.04;
+      letter-spacing: 0.05em;
+      color: #fffaf0;
+      text-shadow: 0 8px 34px rgba(0, 0, 0, 0.85);
+      max-width: 780px;
+    }
+
+    .hero h1 span {
+      display: block;
+      font-size: clamp(1.1rem, 2.2vw, 1.55rem);
+      font-weight: 500;
+      letter-spacing: 0.24em;
+      color: var(--gold-bright);
+      margin-top: 12px;
+      text-transform: uppercase;
+    }
+
+    .hero-desc {
+      margin-top: 22px;
+      max-width: 600px;
+      font-size: clamp(1.02rem, 1.6vw, 1.18rem);
+      color: #dfd6c7;
+      line-height: 1.65;
+      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.8);
+    }
+
+    .hero-stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 28px;
+    }
+
+    .stat-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 16px;
+      border-radius: 12px;
+      background: rgba(18, 15, 12, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: var(--text);
+      font-size: 0.9rem;
+      font-weight: 500;
+      backdrop-filter: blur(8px);
+    }
+
+    .stat-chip strong {
+      color: var(--gold-bright);
+      font-weight: 700;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 30px;
+    }
+
+    .btn-gold {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 26px;
+      border-radius: 12px;
+      border: none;
+      background: linear-gradient(135deg, #e7b963 0%, #c98f32 100%);
+      color: #14100a;
+      font-family: inherit;
+      font-size: 0.98rem;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      box-shadow: 0 10px 28px rgba(224, 173, 84, 0.28);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.07);
+      box-shadow: 0 14px 34px rgba(224, 173, 84, 0.38);
+    }
+
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 14px 22px;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      background: rgba(18, 15, 12, 0.65);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      backdrop-filter: blur(8px);
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .btn-ghost:hover {
+      border-color: var(--gold);
+      background: rgba(224, 173, 84, 0.12);
+    }
+
+    /* HOW IT WORKS STRIP */
+    .steps-strip {
+      max-width: 1240px;
+      margin: 28px auto 0;
+      padding: 0 24px;
+    }
+
+    .steps-box {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      padding: 16px 20px;
+      border-radius: 16px;
+      background: linear-gradient(180deg, rgba(28, 24, 19, 0.8), rgba(18, 15, 12, 0.8));
+      border: 1px solid rgba(224, 173, 84, 0.16);
+    }
+
+    .step-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    .step-num {
+      flex-shrink: 0;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: var(--gold-dim);
+      border: 1px solid var(--gold-border);
+      color: var(--gold-bright);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.85rem;
+    }
+
+    .step-item strong {
+      color: var(--text);
+    }
+
+    /* CONTROLS BAR */
+    .controls-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(10, 9, 8, 0.88);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(224, 173, 84, 0.14);
+      margin-top: 26px;
+      padding: 16px 24px;
+    }
+
+    .controls-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .filter-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tab-btn {
+      padding: 9px 16px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: rgba(255, 255, 255, 0.03);
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .tab-btn:hover {
+      border-color: rgba(224, 173, 84, 0.45);
+      color: var(--text);
+    }
+
+    .tab-btn.active {
+      background: linear-gradient(135deg, rgba(224, 173, 84, 0.24), rgba(224, 173, 84, 0.1));
+      border-color: var(--gold);
+      color: var(--gold-bright);
+    }
+
+    .tab-count {
+      font-size: 0.78rem;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      color: inherit;
+    }
+
+    .search-sort-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .search-box {
+      position: relative;
+      flex: 1;
+      min-width: 240px;
+      max-width: 440px;
+    }
+
+    .search-box svg {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-soft);
+      width: 18px;
+      height: 18px;
+      pointer-events: none;
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 11px 14px 11px 42px;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: #141210;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.94rem;
+      outline: none;
+      transition: border-color 0.2s ease;
+    }
+
+    .search-input:focus {
+      border-color: var(--gold);
+    }
+
+    .search-input::placeholder {
+      color: var(--text-soft);
+    }
+
+    .sort-select {
+      padding: 11px 16px;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: #141210;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.92rem;
+      cursor: pointer;
+      outline: none;
+    }
+
+    .sort-select:focus {
+      border-color: var(--gold);
+    }
+
+    /* MAIN CATALOG */
+    main {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 36px 24px 40px;
+    }
+
+    .category-section {
+      margin-bottom: 54px;
+    }
+
+    .category-header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .category-title {
+      font-family: 'Cinzel', Georgia, serif;
+      font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+      font-weight: 700;
+      color: var(--gold-bright);
+      letter-spacing: 0.04em;
+      white-space: nowrap;
+    }
+
+    .category-line {
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, rgba(224, 173, 84, 0.45), rgba(224, 173, 84, 0.04));
+    }
+
+    .category-badge {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-soft);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+
+    .movie-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(268px, 1fr));
+      gap: 24px;
+    }
+
+    /* MOVIE CARD */
+    .movie-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      background: var(--bg-card);
+      border-radius: var(--radius);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease, box-shadow 0.28s ease;
+    }
+
+    .movie-card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(224, 173, 84, 0.45);
+      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.72), 0 0 26px rgba(224, 173, 84, 0.1);
+    }
+
+    .movie-card.selected {
+      border-color: var(--gold-bright);
+      background: linear-gradient(180deg, #211b13 0%, #15120e 100%);
+      box-shadow: 0 20px 44px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(245, 205, 126, 0.45), 0 0 32px rgba(224, 173, 84, 0.2);
+    }
+
+    .poster-wrap {
+      position: relative;
+      aspect-ratio: 2 / 3;
+      width: 100%;
+      overflow: hidden;
+      background: linear-gradient(145deg, #241d15, #0f0d0b);
+      cursor: pointer;
+    }
+
+    .poster-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1), filter 0.3s ease;
+    }
+
+    .movie-card:hover .poster-wrap img {
+      transform: scale(1.045);
+    }
+
+    .poster-gradient {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(0, 0, 0, 0.52) 0%, rgba(0, 0, 0, 0) 32%, rgba(0, 0, 0, 0) 62%, rgba(20, 17, 13, 0.96) 100%);
+      pointer-events: none;
+    }
+
+    .num-badge {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      z-index: 2;
+      min-width: 42px;
+      height: 42px;
+      padding: 0 10px;
+      border-radius: 12px;
+      background: rgba(12, 10, 8, 0.84);
+      border: 1px solid rgba(224, 173, 84, 0.55);
+      color: var(--gold-bright);
+      font-family: 'Cinzel', Georgia, serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      backdrop-filter: blur(8px);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.6);
+    }
+
+    .movie-card.selected .num-badge {
+      background: linear-gradient(135deg, #f3ca79, #c98f32);
+      color: #14100a;
+      border-color: #fff2d6;
+    }
+
+    .uhd-tag {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      z-index: 2;
+      padding: 5px 10px;
+      border-radius: 8px;
+      background: rgba(12, 10, 8, 0.82);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #f6efe2;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      backdrop-filter: blur(8px);
+    }
+
+    .oscar-ribbon {
+      position: absolute;
+      bottom: 12px;
+      left: 12px;
+      z-index: 2;
+      padding: 5px 11px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, rgba(235, 185, 92, 0.94), rgba(186, 128, 36, 0.94));
+      color: #14100a;
+      font-size: 0.74rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.55);
+    }
+
+    .selected-stamp {
+      position: absolute;
+      bottom: 12px;
+      right: 12px;
+      z-index: 3;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: #25d366;
+      color: #071b0e;
+      font-size: 0.76rem;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      display: none;
+      align-items: center;
+      gap: 5px;
+      box-shadow: 0 6px 18px rgba(37, 211, 102, 0.45);
+    }
+
+    .movie-card.selected .selected-stamp {
+      display: inline-flex;
+    }
+
+    .card-body {
+      padding: 18px 18px 20px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .card-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .genre-pill {
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--gold);
+      letter-spacing: 0.03em;
+    }
+
+    .year-pill {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text-soft);
+    }
+
+    .card-title {
+      font-family: 'Cinzel', Georgia, serif;
+      font-size: 1.18rem;
+      font-weight: 700;
+      line-height: 1.28;
+      color: var(--text);
+      margin-bottom: 4px;
+      cursor: pointer;
+    }
+
+    .card-original {
+      font-size: 0.84rem;
+      color: var(--text-soft);
+      font-style: italic;
+      margin-bottom: 12px;
+    }
+
+    .card-synopsis {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.56;
+      margin-bottom: 18px;
+      flex: 1;
+    }
+
+    .card-actions {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 10px;
+      margin-top: auto;
+    }
+
+    .btn-pick {
+      padding: 12px 14px;
+      border-radius: 11px;
+      border: 1px solid rgba(224, 173, 84, 0.42);
+      background: rgba(224, 173, 84, 0.12);
+      color: var(--gold-bright);
+      font-family: inherit;
+      font-size: 0.92rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: all 0.2s ease;
+    }
+
+    .btn-pick:hover {
+      background: rgba(224, 173, 84, 0.24);
+      border-color: var(--gold-bright);
+    }
+
+    .movie-card.selected .btn-pick {
+      background: linear-gradient(135deg, #e7b963 0%, #c98f32 100%);
+      color: #14100a;
+      border-color: #f7d996;
+      box-shadow: 0 8px 20px rgba(224, 173, 84, 0.28);
+    }
+
+    .btn-info {
+      padding: 12px 14px;
+      border-radius: 11px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .btn-info:hover {
+      border-color: rgba(255, 255, 255, 0.3);
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    /* EMPTY STATE */
+    .empty-state {
+      text-align: center;
+      padding: 64px 20px;
+      border-radius: 18px;
+      border: 1px dashed rgba(224, 173, 84, 0.25);
+      background: rgba(255, 255, 255, 0.02);
+      color: var(--text-muted);
+    }
+
+    .empty-state h3 {
+      font-family: 'Cinzel', Georgia, serif;
+      color: var(--gold-bright);
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+    }
+
+    /* FLOATING SELECTION BAR */
+    .floating-bar {
+      position: fixed;
+      left: 50%;
+      bottom: 18px;
+      transform: translateX(-50%);
+      width: calc(100% - 32px);
+      max-width: 920px;
+      z-index: 60;
+      background: rgba(22, 18, 14, 0.94);
+      border: 1px solid rgba(224, 173, 84, 0.42);
+      border-radius: 18px;
+      padding: 14px 18px;
+      box-shadow: 0 18px 46px rgba(0, 0, 0, 0.82), 0 0 28px rgba(224, 173, 84, 0.14);
+      backdrop-filter: blur(18px);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .floating-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-width: 0;
+      flex: 1;
+    }
+
+    .count-circle {
+      flex-shrink: 0;
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #e7b963, #c98f32);
+      color: #14100a;
+      font-family: 'Cinzel', Georgia, serif;
+      font-size: 1.25rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .floating-text {
+      min-width: 0;
+    }
+
+    .floating-title {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .floating-nums {
+      font-size: 0.84rem;
+      color: var(--gold-bright);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .floating-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .btn-send {
+      padding: 12px 20px;
+      border-radius: 12px;
+      border: none;
+      background: linear-gradient(135deg, #e7b963 0%, #c98f32 100%);
+      color: #14100a;
+      font-family: inherit;
+      font-size: 0.94rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: transform 0.18s ease, filter 0.18s ease;
+    }
+
+    .btn-send:hover:not(:disabled) {
+      transform: translateY(-1px);
+      filter: brightness(1.08);
+    }
+
+    .btn-send:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+
+    /* MODALS */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(5, 4, 3, 0.82);
+      backdrop-filter: blur(10px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+      animation: fadeIn 0.2s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .modal-card {
+      position: relative;
+      width: 100%;
+      max-width: 780px;
+      max-height: 90vh;
+      overflow-y: auto;
+      background: #161310;
+      border: 1px solid rgba(224, 173, 84, 0.35);
+      border-radius: 22px;
+      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.85);
+      padding: 28px;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--text);
+      font-size: 1.25rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.2s ease;
+    }
+
+    .modal-close:hover {
+      background: rgba(224, 173, 84, 0.2);
+      border-color: var(--gold);
+    }
+
+    /* DETAIL MODAL */
+    .detail-layout {
+      display: grid;
+      grid-template-columns: 240px 1fr;
+      gap: 26px;
+      align-items: start;
+    }
+
+    .detail-poster {
+      width: 100%;
+      border-radius: 14px;
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.7);
+      border: 1px solid rgba(224, 173, 84, 0.25);
+    }
+
+    .detail-eyebrow {
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+
+    .detail-title {
+      font-family: 'Cinzel', Georgia, serif;
+      font-size: clamp(1.45rem, 3vw, 2rem);
+      color: var(--text);
+      line-height: 1.2;
+      margin-bottom: 6px;
+      padding-right: 36px;
+    }
+
+    .detail-sub {
+      font-size: 0.98rem;
+      color: var(--text-soft);
+      font-style: italic;
+      margin-bottom: 16px;
+    }
+
+    .detail-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .detail-tag {
+      padding: 6px 12px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .detail-tag.gold {
+      background: var(--gold-dim);
+      border-color: var(--gold-border);
+      color: var(--gold-bright);
+    }
+
+    .detail-synopsis {
+      font-size: 1.02rem;
+      line-height: 1.7;
+      color: #ded5c7;
+      margin-bottom: 24px;
+    }
+
+    .detail-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn-trailer {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 13px 20px;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.94rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    .btn-trailer:hover {
+      border-color: #ff4d4d;
+      background: rgba(255, 77, 77, 0.14);
+      color: #fff;
+    }
+
+    /* SUMMARY MODAL */
+    .summary-header h2 {
+      font-family: 'Cinzel', Georgia, serif;
+      font-size: 1.6rem;
+      color: var(--gold-bright);
+      margin-bottom: 6px;
+    }
+
+    .summary-header p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-bottom: 20px;
+    }
+
+    .picked-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 22px;
+      max-height: 320px;
+      overflow-y: auto;
+      padding-right: 4px;
+    }
+
+    .picked-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(224, 173, 84, 0.16);
+    }
+
+    .picked-item-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .picked-thumb {
+      width: 38px;
+      height: 56px;
+      border-radius: 6px;
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+
+    .picked-name {
+      font-weight: 700;
+      font-size: 0.96rem;
+      color: var(--text);
+    }
+
+    .picked-meta {
+      font-size: 0.82rem;
+      color: var(--text-soft);
+    }
+
+    .btn-remove-sm {
+      padding: 6px 10px;
+      border-radius: 8px;
+      border: 1px solid rgba(224, 93, 93, 0.35);
+      background: rgba(224, 93, 93, 0.1);
+      color: #f39595;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .btn-remove-sm:hover {
+      background: rgba(224, 93, 93, 0.24);
+    }
+
+    .summary-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .btn-whatsapp {
+      padding: 15px 18px;
+      border-radius: 12px;
+      border: none;
+      background: var(--whatsapp);
+      color: #06210f;
+      font-family: inherit;
+      font-size: 0.98rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      text-decoration: none;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn-whatsapp:hover {
+      background: var(--whatsapp-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-copy {
+      padding: 15px 18px;
+      border-radius: 12px;
+      border: 1px solid var(--gold);
+      background: rgba(224, 173, 84, 0.14);
+      color: var(--gold-bright);
+      font-family: inherit;
+      font-size: 0.98rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      transition: all 0.2s ease;
+    }
+
+    .btn-copy:hover {
+      background: rgba(224, 173, 84, 0.24);
+    }
+
+    .btn-clear-all {
+      width: 100%;
+      padding: 11px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      background: transparent;
+      color: var(--text-soft);
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .btn-clear-all:hover {
+      color: #f39595;
+      border-color: rgba(224, 93, 93, 0.35);
+    }
+
+    footer {
+      text-align: center;
+      padding: 28px 24px 12px;
+      color: var(--text-soft);
+      font-size: 0.86rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      max-width: 1240px;
+      margin: 12px auto 0;
+    }
+
+    footer strong {
+      color: var(--gold);
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 820px) {
+      .hero {
+        min-height: 62vh;
+        padding: 48px 18px 40px;
+      }
+      .hero-bg {
+        background-position: 70% center;
+      }
+      .steps-box {
+        grid-template-columns: 1fr;
+      }
+      .detail-layout {
+        grid-template-columns: 1fr;
+      }
+      .detail-poster {
+        max-width: 210px;
+        margin: 0 auto;
+        display: block;
+      }
+      .summary-actions {
+        grid-template-columns: 1fr;
+      }
+      .floating-bar {
+        padding: 12px 14px;
+        bottom: 12px;
+        width: calc(100% - 20px);
+      }
+      .floating-title {
+        font-size: 0.9rem;
+      }
+      .btn-send {
+        padding: 11px 14px;
+        font-size: 0.88rem;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .movie-grid {
+        grid-template-columns: 1fr;
+      }
+      .category-title {
+        white-space: normal;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-overlay" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <div class="uhd-pill">
+        <span class="dot"></span>
+        Seleção Especial • Disco 4K Ultra HD
+      </div>
+      <h1>
+        CLINT EASTWOOD
+        <span>Coleção 4K Ultra HD</span>
+      </h1>
+      <p class="hero-desc">
+        Escolha os filmes que você gostaria de assistir ou ter na coleção. Todos os 18 títulos abaixo possuem lançamento oficial em disco 4K Ultra HD.
+      </p>
+      <div class="hero-stats">
+        <div class="stat-chip">🎬 <strong>18</strong> filmes clássicos</div>
+        <div class="stat-chip">💿 <strong>4K Ultra HD</strong> em disco</div>
+        <div class="stat-chip">🗓️ <strong>1964 – 2021</strong></div>
+      </div>
+      <div class="hero-cta-row">
+        <a href="#catalogo" class="btn-gold">Explorar Catálogo ↓</a>
+        <button type="button" class="btn-ghost" id="heroOpenSummary">Ver Minha Seleção (<span id="heroCount">0</span>)</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HOW IT WORKS -->
+  <section class="steps-strip" aria-label="Como escolher">
+    <div class="steps-box">
+      <div class="step-item">
+        <span class="step-num">1</span>
+        <span><strong>Explore os filmes</strong> por categoria ou toque no pôster para ver detalhes e trailer.</span>
+      </div>
+      <div class="step-item">
+        <span class="step-num">2</span>
+        <span><strong>Toque em “Escolher”</strong> em todos os títulos que você quiser assistir ou colecionar.</span>
+      </div>
+      <div class="step-item">
+        <span class="step-num">3</span>
+        <span><strong>Envie sua lista</strong> pronta com os números direto no WhatsApp com um clique.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- STICKY CONTROLS -->
+  <nav class="controls-wrap" id="catalogo" aria-label="Filtros do catálogo">
+    <div class="controls-inner">
+      <div class="filter-tabs" role="tablist">
+        <button class="tab-btn active" data-filter="all" role="tab">Todos <span class="tab-count">18</span></button>
+        <button class="tab-btn" data-filter="modernos" role="tab">Filmes mais modernos <span class="tab-count">4</span></button>
+        <button class="tab-btn" data-filter="policiais" role="tab">Policiais, suspense e aventura <span class="tab-count">4</span></button>
+        <button class="tab-btn" data-filter="westerns" role="tab">Westerns e clássicos <span class="tab-count">10</span></button>
+        <button class="tab-btn" data-filter="selected" role="tab">★ Meus Escolhidos <span class="tab-count" id="tabSelectedCount">0</span></button>
+      </div>
+
+      <div class="search-sort-row">
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input type="search" id="searchInput" class="search-input" placeholder="Buscar por título, ano ou gênero..." aria-label="Buscar filmes" />
+        </div>
+        <select id="sortSelect" class="sort-select" aria-label="Ordenar filmes">
+          <option value="order">Ordem da lista (#1 – #18)</option>
+          <option value="newest">Mais recentes primeiro</option>
+          <option value="oldest">Mais antigos primeiro</option>
+        </select>
+      </div>
+    </div>
+  </nav>
+
+  <!-- CATALOG -->
+  <main id="catalogRoot"></main>
+
+  <footer>
+    <strong>Filmes do Clint Eastwood — Seleção 4K Ultra HD</strong><br />
+    Quais você escolheria? Selecione seus favoritos acima ou responda pelos números.
+  </footer>
+
+  <!-- FLOATING SELECTION BAR -->
+  <div class="floating-bar" role="region" aria-label="Resumo da seleção">
+    <div class="floating-left">
+      <div class="count-circle" id="barCount">0</div>
+      <div class="floating-text">
+        <div class="floating-title" id="barTitle">Nenhum filme escolhido ainda</div>
+        <div class="floating-nums" id="barNums">Toque em “+ Escolher” nos seus favoritos</div>
+      </div>
+    </div>
+    <div class="floating-actions">
+      <button type="button" class="btn-send" id="openSummaryBtn" disabled>
+        Finalizar Seleção →
+      </button>
+    </div>
+  </div>
+
+  <!-- DETAIL MODAL -->
+  <div class="modal-backdrop" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="closeDetailModal" aria-label="Fechar detalhes">×</button>
+      <div class="detail-layout">
+        <img id="detailPoster" class="detail-poster" src="" alt="" />
+        <div>
+          <div class="detail-eyebrow" id="detailCategory"></div>
+          <h2 class="detail-title" id="detailTitle"></h2>
+          <div class="detail-sub" id="detailOriginal"></div>
+          <div class="detail-tags" id="detailTags"></div>
+          <p class="detail-synopsis" id="detailSynopsis"></p>
+          <div class="detail-buttons">
+            <button type="button" class="btn-gold" id="detailPickBtn"></button>
+            <a id="detailTrailerLink" class="btn-trailer" href="#" target="_blank" rel="noopener noreferrer">
+              ▶ Ver Trailer no YouTube
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SUMMARY MODAL -->
+  <div class="modal-backdrop" id="summaryModal" role="dialog" aria-modal="true" aria-labelledby="summaryHeading">
+    <div class="modal-card" style="max-width: 620px;">
+      <button type="button" class="modal-close" id="closeSummaryModal" aria-label="Fechar seleção">×</button>
+      <div class="summary-header">
+        <h2 id="summaryHeading">Sua Seleção 4K Ultra HD</h2>
+        <p id="summarySubtitle">Confira os filmes escolhidos e envie sua lista com um toque.</p>
+      </div>
+      <div class="picked-list" id="pickedList"></div>
+      <div class="summary-actions">
+        <a id="whatsappBtn" class="btn-whatsapp" href="#" target="_blank" rel="noopener noreferrer">
+          💬 Enviar no WhatsApp
+        </a>
+        <button type="button" class="btn-copy" id="copyListBtn">
+          📋 Copiar Lista
+        </button>
+      </div>
+      <button type="button" class="btn-clear-all" id="clearAllBtn">Limpar toda a seleção</button>
+    </div>
+  </div>
+
+  <script>
+    const CATEGORIES = {
+      modernos: {
+        title: "Filmes mais modernos",
+        subtitle: "Obras marcantes da fase recente e consagrada"
+      },
+      policiais: {
+        title: "Policiais, suspense e aventura",
+        subtitle: "Ação, tensão e personagens inesquecíveis"
+      },
+      westerns: {
+        title: "Westerns e clássicos",
+        subtitle: "O faroeste imortal e grandes clássicos do cinema"
+      }
+    };
+
+    const MOVIES = [
+      {
+        id: 1,
+        category: "modernos",
+        title: "A Mula",
+        original: "The Mule",
+        year: 2018,
+        genre: "Drama / Crime",
+        synopsis: "Um homem de 90 anos, endividado e com problemas familiares, aceita transportar mercadorias para um cartel mexicano. Baseado em uma história real.",
+        poster: "posters/01.png"
+      },
+      {
+        id: 2,
+        category: "modernos",
+        title: "Cry Macho",
+        original: "Cry Macho",
+        year: 2021,
+        genre: "Drama / Western",
+        synopsis: "Um ex-peão de rodeio recebe a missão de buscar um adolescente no México e levá-lo ao Texas. Uma história sobre envelhecimento, amizade e recomeços.",
+        poster: "posters/02.png"
+      },
+      {
+        id: 3,
+        category: "modernos",
+        title: "Os Imperdoáveis",
+        original: "Unforgiven",
+        year: 1992,
+        genre: "Western / Drama",
+        synopsis: "Um antigo pistoleiro, que abandonou a violência, aceita um último trabalho como caçador de recompensas. Vencedor de quatro Oscars, incluindo Melhor Filme.",
+        poster: "posters/03.jpg",
+        badge: "★ 4 Oscars"
+      },
+      {
+        id: 4,
+        category: "modernos",
+        title: "Na Linha de Fogo",
+        original: "In the Line of Fire",
+        year: 1993,
+        genre: "Suspense / Ação",
+        synopsis: "Um agente veterano do serviço secreto precisa impedir um atentado contra o presidente americano.",
+        poster: "posters/04.jpg"
+      },
+      {
+        id: 5,
+        category: "policiais",
+        title: "Perseguidor Implacável",
+        original: "Dirty Harry",
+        year: 1971,
+        genre: "Policial / Ação",
+        synopsis: "Um detetive de São Francisco enfrenta um assassino em série conhecido como Scorpio.",
+        poster: "posters/05.jpg"
+      },
+      {
+        id: 6,
+        category: "policiais",
+        title: "Alcatraz: Fuga Impossível",
+        original: "Escape from Alcatraz",
+        year: 1979,
+        genre: "Suspense / Drama",
+        synopsis: "Baseado na famosa tentativa de fuga da prisão de segurança máxima de Alcatraz.",
+        poster: "posters/06.jpg"
+      },
+      {
+        id: 7,
+        category: "policiais",
+        title: "Licença para Matar",
+        original: "The Eiger Sanction",
+        year: 1975,
+        genre: "Ação / Suspense",
+        synopsis: "Um ex-assassino profissional precisa realizar uma missão envolvendo espionagem e uma perigosa escalada nos Alpes suíços.",
+        poster: "posters/07.jpg"
+      },
+      {
+        id: 8,
+        category: "policiais",
+        title: "O Último Golpe",
+        original: "Thunderbolt and Lightfoot",
+        year: 1974,
+        genre: "Crime / Aventura",
+        synopsis: "Um assaltante de bancos se une a um jovem aventureiro para tentar realizar um grande roubo.",
+        poster: "posters/08.jpg"
+      },
+      {
+        id: 9,
+        category: "westerns",
+        title: "Três Homens em Conflito",
+        original: "The Good, the Bad and the Ugly",
+        year: 1966,
+        genre: "Western",
+        synopsis: "Três pistoleiros disputam uma fortuna em ouro durante a Guerra Civil Americana. Um dos grandes clássicos do cinema.",
+        poster: "posters/09.jpg",
+        badge: "★ Clássico Absoluto"
+      },
+      {
+        id: 10,
+        category: "westerns",
+        title: "Por uns Dólares a Mais",
+        original: "For a Few Dollars More",
+        year: 1965,
+        genre: "Western",
+        synopsis: "Dois caçadores de recompensas perseguem um perigoso criminoso no Velho Oeste.",
+        poster: "posters/10.jpg"
+      },
+      {
+        id: 11,
+        category: "westerns",
+        title: "Por um Punhado de Dólares",
+        original: "A Fistful of Dollars",
+        year: 1964,
+        genre: "Western",
+        synopsis: "Um pistoleiro chega a uma cidade dominada por duas famílias rivais e decide tirar proveito da situação.",
+        poster: "posters/11.jpg"
+      },
+      {
+        id: 12,
+        category: "westerns",
+        title: "O Fora da Lei Josey Wales",
+        original: "The Outlaw Josey Wales",
+        year: 1976,
+        genre: "Western / Drama",
+        synopsis: "Um fazendeiro perde a família durante a Guerra Civil e parte em busca de vingança.",
+        poster: "posters/12.jpg"
+      },
+      {
+        id: 13,
+        category: "westerns",
+        title: "O Cavaleiro Solitário",
+        original: "Pale Rider",
+        year: 1985,
+        genre: "Western",
+        synopsis: "Um misterioso pistoleiro aparece para proteger uma comunidade de garimpeiros ameaçada por um poderoso empresário.",
+        poster: "posters/13.jpg"
+      },
+      {
+        id: 14,
+        category: "westerns",
+        title: "A Marca da Forca",
+        original: "Hang 'Em High",
+        year: 1968,
+        genre: "Western",
+        synopsis: "Um homem sobrevive a um linchamento injusto e retorna para buscar justiça.",
+        poster: "posters/14.jpg"
+      },
+      {
+        id: 15,
+        category: "westerns",
+        title: "O Estranho Sem Nome",
+        original: "High Plains Drifter",
+        year: 1973,
+        genre: "Western / Suspense",
+        synopsis: "Um misterioso pistoleiro chega a uma cidade e passa a confrontar seus moradores com um passado violento.",
+        poster: "posters/15.jpg"
+      },
+      {
+        id: 16,
+        category: "westerns",
+        title: "Os Abutres Têm Fome",
+        original: "Two Mules for Sister Sara",
+        year: 1970,
+        genre: "Western / Aventura",
+        synopsis: "Um mercenário americano ajuda uma freira a atravessar território mexicano em meio a conflitos revolucionários.",
+        poster: "posters/16.jpg"
+      },
+      {
+        id: 17,
+        category: "westerns",
+        title: "A Última Canção",
+        original: "Paint Your Wagon",
+        year: 1969,
+        genre: "Musical / Western",
+        synopsis: "Dois garimpeiros vivem aventuras durante a corrida do ouro na Califórnia.",
+        poster: "posters/17.jpg"
+      },
+      {
+        id: 18,
+        category: "westerns",
+        title: "Perversa Paixão",
+        original: "Play Misty for Me",
+        year: 1971,
+        genre: "Suspense psicológico",
+        synopsis: "Um radialista começa um relacionamento com uma mulher que desenvolve uma obsessão perigosa por ele.",
+        poster: "posters/18.jpg"
+      }
+    ];
+
+    const STORAGE_KEY = "clint_eastwood_4k_picks_v1";
+    let selectedIds = loadSelection();
+    let currentFilter = "all";
+    let searchQuery = "";
+    let currentSort = "order";
+    let activeDetailId = null;
+
+    function loadSelection() {
+      try {
+        const params = new URLSearchParams(window.location.search);
+        if (params.has("picks")) {
+          const fromUrl = params.get("picks").split(",").map(Number).filter(n => n >= 1 && n <= 18);
+          if (fromUrl.length) return new Set(fromUrl);
+        }
+        const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+        return new Set(saved.filter(n => typeof n === "number" && n >= 1 && n <= 18));
+      } catch {
+        return new Set();
+      }
+    }
+
+    function saveSelection() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify([...selectedIds].sort((a, b) => a - b)));
+      } catch {}
+    }
+
+    function togglePick(id) {
+      if (selectedIds.has(id)) {
+        selectedIds.delete(id);
+      } else {
+        selectedIds.add(id);
+      }
+      saveSelection();
+      updateSelectionUI();
+      renderCatalog();
+      if (activeDetailId === id) {
+        updateDetailPickButton(id);
+      }
+    }
+
+    function getFilteredMovies() {
+      const q = searchQuery.trim().toLowerCase();
+      let list = MOVIES.filter(m => {
+        if (currentFilter === "selected" && !selectedIds.has(m.id)) return false;
+        if (currentFilter !== "all" && currentFilter !== "selected" && m.category !== currentFilter) return false;
+        if (q) {
+          const haystack = `${m.id} ${m.title} ${m.original} ${m.year} ${m.genre} ${m.synopsis}`.toLowerCase();
+          return haystack.includes(q);
+        }
+        return true;
+      });
+
+      if (currentSort === "newest") {
+        list = [...list].sort((a, b) => b.year - a.year || a.id - b.id);
+      } else if (currentSort === "oldest") {
+        list = [...list].sort((a, b) => a.year - b.year || a.id - b.id);
+      } else {
+        list = [...list].sort((a, b) => a.id - b.id);
+      }
+      return list;
+    }
+
+    function createCardHTML(movie) {
+      const isPicked = selectedIds.has(movie.id);
+      const numStr = String(movie.id).padStart(2, "0");
+      return `
+        <article class="movie-card ${isPicked ? "selected" : ""}" data-id="${movie.id}">
+          <div class="poster-wrap" onclick="openDetail(${movie.id})">
+            <img src="${movie.poster}" alt="Pôster de ${movie.title} (${movie.year})" loading="lazy" />
+            <div class="poster-gradient"></div>
+            <div class="num-badge">#${numStr}</div>
+            <div class="uhd-tag">4K UHD</div>
+            ${movie.badge ? `<div class="oscar-ribbon">${movie.badge}</div>` : ""}
+            <div class="selected-stamp">✓ Escolhido</div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="genre-pill">${movie.genre}</span>
+              <span class="year-pill">${movie.year}</span>
+            </div>
+            <h3 class="card-title" onclick="openDetail(${movie.id})">${movie.id}. ${movie.title}</h3>
+            <div class="card-original">${movie.original} (${movie.year})</div>
+            <p class="card-synopsis">${movie.synopsis}</p>
+            <div class="card-actions">
+              <button type="button" class="btn-pick" onclick="togglePick(${movie.id})">
+                ${isPicked ? "✓ Escolhido" : "+ Escolher"}
+              </button>
+              <button type="button" class="btn-info" onclick="openDetail(${movie.id})">
+                Detalhes
+              </button>
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
+    function renderCatalog() {
+      const root = document.getElementById("catalogRoot");
+      const list = getFilteredMovies();
+
+      if (list.length === 0) {
+        root.innerHTML = `
+          <div class="empty-state">
+            <h3>${currentFilter === "selected" ? "Nenhum filme escolhido ainda" : "Nenhum filme encontrado"}</h3>
+            <p>${currentFilter === "selected"
+              ? "Volte para “Todos” e toque em “+ Escolher” nos filmes que você gostaria de assistir ou colecionar."
+              : "Tente buscar por outro título, ano ou gênero."}</p>
+          </div>
+        `;
+        return;
+      }
+
+      // Group by category when viewing "all" in default order with no search
+      if (currentFilter === "all" && currentSort === "order" && !searchQuery.trim()) {
+        const order = ["modernos", "policiais", "westerns"];
+        root.innerHTML = order.map(catKey => {
+          const items = list.filter(m => m.category === catKey);
+          const meta = CATEGORIES[catKey];
+          return `
+            <section class="category-section">
+              <div class="category-header">
+                <h2 class="category-title">${meta.title}</h2>
+                <div class="category-line"></div>
+                <span class="category-badge">${items.length} títulos</span>
+              </div>
+              <div class="movie-grid">
+                ${items.map(createCardHTML).join("")}
+              </div>
+            </section>
+          `;
+        }).join("");
+      } else {
+        const heading =
+          currentFilter === "selected"
+            ? "Meus Filmes Escolhidos"
+            : currentFilter === "all"
+            ? "Todos os Filmes"
+            : CATEGORIES[currentFilter].title;
+
+        root.innerHTML = `
+          <section class="category-section">
+            <div class="category-header">
+              <h2 class="category-title">${heading}</h2>
+              <div class="category-line"></div>
+              <span class="category-badge">${list.length} ${list.length === 1 ? "título" : "títulos"}</span>
+            </div>
+            <div class="movie-grid">
+              ${list.map(createCardHTML).join("")}
+            </div>
+          </section>
+        `;
+      }
+    }
+
+    function updateSelectionUI() {
+      const sorted = [...selectedIds].sort((a, b) => a - b);
+      const count = sorted.length;
+
+      document.getElementById("barCount").textContent = count;
+      document.getElementById("heroCount").textContent = count;
+      document.getElementById("tabSelectedCount").textContent = count;
+
+      const barTitle = document.getElementById("barTitle");
+      const barNums = document.getElementById("barNums");
+      const openBtn = document.getElementById("openSummaryBtn");
+
+      if (count === 0) {
+        barTitle.textContent = "Nenhum filme escolhido ainda";
+        barNums.textContent = "Toque em “+ Escolher” nos seus favoritos";
+        openBtn.disabled = true;
+      } else {
+        barTitle.textContent = count === 1 ? "1 filme escolhido" : `${count} filmes escolhidos`;
+        barNums.textContent = "Números: " + sorted.map(n => `#${n}`).join(", ");
+        openBtn.disabled = false;
+      }
+    }
+
+    function openDetail(id) {
+      const movie = MOVIES.find(m => m.id === id);
+      if (!movie) return;
+      activeDetailId = id;
+
+      document.getElementById("detailPoster").src = movie.poster;
+      document.getElementById("detailPoster").alt = `Pôster de ${movie.title}`;
+      document.getElementById("detailCategory").textContent = `#${String(movie.id).padStart(2, "0")} • ${CATEGORIES[movie.category].title}`;
+      document.getElementById("detailTitle").textContent = `${movie.id}. ${movie.title}`;
+      document.getElementById("detailOriginal").textContent = `${movie.original} (${movie.year})`;
+      document.getElementById("detailSynopsis").textContent = movie.synopsis;
+
+      const tagsEl = document.getElementById("detailTags");
+      tagsEl.innerHTML = `
+        <span class="detail-tag gold">💿 Disco 4K Ultra HD</span>
+        <span class="detail-tag">${movie.genre}</span>
+        <span class="detail-tag">${movie.year}</span>
+        ${movie.badge ? `<span class="detail-tag gold">${movie.badge}</span>` : ""}
+      `;
+
+      const ytQuery = encodeURIComponent(`${movie.original} ${movie.year} Clint Eastwood official trailer`);
+      document.getElementById("detailTrailerLink").href = `https://www.youtube.com/results?search_query=${ytQuery}`;
+
+      updateDetailPickButton(id);
+      document.getElementById("detailModal").classList.add("open");
+      document.body.style.overflow = "hidden";
+    }
+
+    function updateDetailPickButton(id) {
+      const btn = document.getElementById("detailPickBtn");
+      const picked = selectedIds.has(id);
+      btn.textContent = picked ? "✓ Escolhido (clique para remover)" : "+ Escolher este Filme";
+      btn.onclick = () => togglePick(id);
+    }
+
+    function closeDetail() {
+      activeDetailId = null;
+      document.getElementById("detailModal").classList.remove("open");
+      document.body.style.overflow = "";
+    }
+
+    function buildShareMessage() {
+      const sorted = [...selectedIds].sort((a, b) => a - b);
+      const lines = sorted.map(id => {
+        const m = MOVIES.find(x => x.id === id);
+        return `${m.id}. ${m.title} (${m.original} – ${m.year})`;
+      });
+      return `🎬 *Minha seleção Clint Eastwood 4K Ultra HD:*\n\n${lines.join("\n")}\n\nNúmeros escolhidos: ${sorted.join(", ")}`;
+    }
+
+    function openSummary() {
+      const sorted = [...selectedIds].sort((a, b) => a - b);
+      const listEl = document.getElementById("pickedList");
+      const subEl = document.getElementById("summarySubtitle");
+      const waBtn = document.getElementById("whatsappBtn");
+      const copyBtn = document.getElementById("copyListBtn");
+      const clearBtn = document.getElementById("clearAllBtn");
+
+      if (sorted.length === 0) {
+        subEl.textContent = "Você ainda não escolheu nenhum filme. Feche esta janela e toque em “+ Escolher” nos filmes que gostar.";
+        listEl.innerHTML = "";
+        waBtn.style.display = "none";
+        copyBtn.style.display = "none";
+        clearBtn.style.display = "none";
+      } else {
+        subEl.textContent = `${sorted.length} ${sorted.length === 1 ? "filme selecionado" : "filmes selecionados"} (números: ${sorted.join(", ")}).`;
+        listEl.innerHTML = sorted.map(id => {
+          const m = MOVIES.find(x => x.id === id);
+          return `
+            <div class="picked-item">
+              <div class="picked-item-left">
+                <img class="picked-thumb" src="${m.poster}" alt="${m.title}" />
+                <div>
+                  <div class="picked-name">#${m.id} — ${m.title}</div>
+                  <div class="picked-meta">${m.original} • ${m.year} • ${m.genre}</div>
+                </div>
+              </div>
+              <button type="button" class="btn-remove-sm" onclick="removeFromSummary(${m.id})">Remover</button>
+            </div>
+          `;
+        }).join("");
+
+        const msg = buildShareMessage();
+        waBtn.href = `https://wa.me/?text=${encodeURIComponent(msg)}`;
+        waBtn.style.display = "inline-flex";
+        copyBtn.style.display = "inline-flex";
+        copyBtn.textContent = "📋 Copiar Lista";
+        clearBtn.style.display = "block";
+      }
+
+      document.getElementById("summaryModal").classList.add("open");
+      document.body.style.overflow = "hidden";
+    }
+
+    function removeFromSummary(id) {
+      selectedIds.delete(id);
+      saveSelection();
+      updateSelectionUI();
+      renderCatalog();
+      openSummary();
+    }
+
+    function closeSummary() {
+      document.getElementById("summaryModal").classList.remove("open");
+      document.body.style.overflow = "";
+    }
+
+    // Event bindings
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        currentFilter = btn.dataset.filter;
+        renderCatalog();
+      });
+    });
+
+    document.getElementById("searchInput").addEventListener("input", e => {
+      searchQuery = e.target.value;
+      renderCatalog();
+    });
+
+    document.getElementById("sortSelect").addEventListener("change", e => {
+      currentSort = e.target.value;
+      renderCatalog();
+    });
+
+    document.getElementById("openSummaryBtn").addEventListener("click", openSummary);
+    document.getElementById("heroOpenSummary").addEventListener("click", openSummary);
+    document.getElementById("closeDetailModal").addEventListener("click", closeDetail);
+    document.getElementById("closeSummaryModal").addEventListener("click", closeSummary);
+
+    document.getElementById("detailModal").addEventListener("click", e => {
+      if (e.target.id === "detailModal") closeDetail();
+    });
+    document.getElementById("summaryModal").addEventListener("click", e => {
+      if (e.target.id === "summaryModal") closeSummary();
+    });
+
+    document.addEventListener("keydown", e => {
+      if (e.key === "Escape") {
+        closeDetail();
+        closeSummary();
+      }
+    });
+
+    document.getElementById("copyListBtn").addEventListener("click", async () => {
+      const btn = document.getElementById("copyListBtn");
+      try {
+        await navigator.clipboard.writeText(buildShareMessage());
+        btn.textContent = "✓ Lista copiada!";
+        setTimeout(() => { btn.textContent = "📋 Copiar Lista"; }, 2400);
+      } catch {
+        btn.textContent = "Copie pelo WhatsApp";
+      }
+    });
+
+    document.getElementById("clearAllBtn").addEventListener("click", () => {
+      selectedIds.clear();
+      saveSelection();
+      updateSelectionUI();
+      renderCatalog();
+      closeSummary();
+    });
+
+    // Init
+    updateSelectionUI();
+    renderCatalog();
+  </script>
+</body>
+</html>
